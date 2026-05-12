@@ -1,0 +1,27 @@
+schema_version: "1.0"
+
+extension:
+  id: trace
+  name: Spec Trace
+  version: "1.0.0"
+  description: "Build a requirement → test traceability matrix from spec.md and the test suite — surface untested requirements and orphan tests"
+  author: Quratulain-bilal
+  repository: https://github.com/Quratulain-bilal/spec-kit-trace
+  license: MIT
+
+requires:
+  spec_kit: ">= 0.4.0"
+
+provides:
+  commands:
+    - speckit.trace.build
+    - speckit.trace.gaps
+    - speckit.trace.orphans
+    - speckit.trace.report
+
+tags:
+  - traceability
+  - testing
+  - coverage
+  - compliance
+  - requirements
